@@ -98,4 +98,4 @@ See [Architecture](ARCHITECTURE.md) for payloads and sync rules.
 - If the device shows the default example tasks, it has not received a config yet: check `todo_3310/config` on the broker and the HA automation trace of "todo_3310 - Send config to CoreInk".
 - If HA entities are missing, validate the package, restart HA and inspect logs and the entity registry.
 - If firmware validation fails, do not flash; check the ESPHome version and the compile log.
-- The integration is experimental and has not yet been confirmed by an end-to-end hardware test.
+- `todo_3310` runs daily on the author's CoreInk. Other setups have not been tested yet.
