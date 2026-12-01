@@ -1,6 +1,6 @@
 # Deployment guide
 
-This guide covers the current experimental integration. Back up your ESPHome and Home Assistant configuration before testing.
+This guide covers the current integration. Back up your ESPHome and Home Assistant configuration before testing.
 
 ## Prerequisites
 
